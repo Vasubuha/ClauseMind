@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-google-genai
+langchain-groq
+langchain-text-splitters
+python-dotenv
+pypdf
+faiss-cpu
+sentence-transformers
+plotly
+pandas
